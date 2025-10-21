@@ -1,0 +1,12 @@
+{
+  "name": "gradevue-purple-auth",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node proxy/server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "express": "^4.19.2"
+  }
+}
